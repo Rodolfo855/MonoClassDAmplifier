@@ -4903,16 +4903,6 @@
 		)
 		(uuid "017c35d5-8fef-4ca8-9e77-78af8d1907fb")
 	)
-	(text "1k"
-		(exclude_from_sim no)
-		(at 96.52 112.014 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0fa65e77-e9ea-4b8d-9aca-62713f056249")
-	)
 	(text "3.3k"
 		(exclude_from_sim no)
 		(at 160.274 84.836 0)
@@ -5219,16 +5209,6 @@
 			)
 		)
 		(uuid "e1b13934-aea7-4b3f-8595-4b57377d9df8")
-	)
-	(text "1k"
-		(exclude_from_sim no)
-		(at 134.112 111.506 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e634783a-0a42-402a-834e-74738354c1f2")
 	)
 	(text "Gain\n(1-11)X"
 		(exclude_from_sim no)
@@ -20077,14 +20057,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 132.08 111.7599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
@@ -23832,13 +23811,12 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 96.52 110.49 90)
+		(property "Value" "10k"
+			(at 96.52 111.76 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
